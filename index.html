@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daliya Paul — IoT Security Researcher & Innovator</title>
+    <meta name="description" content="Portfolio of Daliya Paul — CSE (IoT) student, quantum-safe security researcher, AI platform builder, and award-winning innovator at UEM Kolkata.">
+    <meta name="keywords" content="Daliya Paul, IoT Security, Quantum Cryptography, Portfolio, CSE, UEM Kolkata">
+    <meta name="author" content="Daliya Paul">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== LOADER ===== -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-initials">DP</div>
+            <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- ===== SCROLL PROGRESS BAR ===== -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+
+    <!-- ===== CURSOR GLOW ===== -->
+    <div id="cursor-glow" class="cursor-glow"></div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar" class="navbar">
+        <a href="#hero" class="nav-logo">D<span>P</span></a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+            <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+            <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+            <li><a href="#achievements" class="nav-link" data-section="achievements">Awards</a></li>
+            <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+            <li><a href="#certificates" class="nav-link" data-section="certificates">Certs</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <canvas id="circuit-canvas"></canvas>
+            <div class="gradient-mesh"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">
+                <span class="gradient-text">Daliya Paul</span>
+            </h1>
+            <div class="hero-typewriter">
+                <span class="typewriter-prefix">I'm a </span>
+                <span class="typewriter-text" id="typewriter"></span>
+                <span class="typewriter-cursor">|</span>
+            </div>
+            <p class="hero-subtitle">B.Tech CSE (IoT) · UEM Kolkata · 2nd Year</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary magnetic-btn">
+                    <span>View My Work</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#" class="btn btn-ghost magnetic-btn">
+                    <span>Download CV</span>
+                    <i class="fas fa-download"></i>
+                </a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://linkedin.com/in/daliya-paul-4b80393a9" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:daliyapaul05@gmail.com" class="social-icon" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="tel:+919748753104" class="social-icon" aria-label="Phone">
+                    <i class="fas fa-phone"></i>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="section-number">01.</span> About Me
+            </h2>
+            <div class="about-grid">
+                <div class="about-avatar reveal-up">
+                    <div class="avatar-ring">
+                        <div class="avatar-inner">
+                            <img src="daliya.jpg" alt="Daliya Paul" class="avatar-photo">
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text reveal-up">
+                    <p class="about-bio">
+                        Results-oriented Computer Science student with a talent for 
+                        leveraging technology to optimize processes and drive innovation. 
+                        Passionate about <span class="highlight">IoT security</span>, 
+                        <span class="highlight">AI-powered platforms</span>, and building 
+                        solutions that create <span class="highlight">real impact</span>.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <span class="stat-icon">⚡</span>
+                            <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-icon">🏆</span>
+                            <span class="stat-number" data-target="9">0</span>
+                            <span class="stat-label">Awards</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-icon">📄</span>
+                            <span class="stat-number" data-target="1">0</span>
+                            <span class="stat-label">Publication</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="section-number">02.</span> Skills & Tools
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category reveal-up">
+                    <h3 class="skill-category-title"><span class="skill-emoji">💻</span> Programming</h3>
+                    <div class="skill-badges">
+                        <span class="skill-badge badge-purple">C</span>
+                        <span class="skill-badge badge-purple">Java</span>
+                        <span class="skill-badge badge-purple">HTML</span>
+                        <span class="skill-badge badge-purple">CSS</span>
+                        <span class="skill-badge badge-purple">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal-up">
+                    <h3 class="skill-category-title"><span class="skill-emoji">🤖</span> AI & Emerging Tech</h3>
+                    <div class="skill-badges">
+                        <span class="skill-badge badge-cyan">Claude Code</span>
+                        <span class="skill-badge badge-cyan">AI Workflows</span>
+                        <span class="skill-badge badge-cyan">Smart Algorithms</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal-up">
+                    <h3 class="skill-category-title"><span class="skill-emoji">🔐</span> IoT Security</h3>
+                    <div class="skill-badges">
+                        <span class="skill-badge badge-gold">CRYSTALS-Kyber</span>
+                        <span class="skill-badge badge-gold">ASCON-128</span>
+                        <span class="skill-badge badge-gold">Quantum Cryptography</span>
+                        <span class="skill-badge badge-gold">ARM Microcontrollers</span>
+                        <span class="skill-badge badge-gold">Embedded Systems</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="section-number">03.</span> Featured Projects
+            </h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card reveal-up" data-color="cyan">
+                    <div class="project-border"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-icon">🔐</span>
+                            <span class="project-status status-published">📄 Conference Published — Apr 2026</span>
+                        </div>
+                        <h3 class="project-title">Hybrid Quantum-Safe IoT Security</h3>
+                        <p class="project-desc">
+                            Engineered a 'Security at the Source' framework using CRYSTALS-Kyber 
+                            and ASCON-128 to secure resource-constrained IoT sensors against 
+                            classical and quantum-era attacks on ARM microcontrollers.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">CRYSTALS-Kyber</span>
+                            <span class="tag">ASCON-128</span>
+                            <span class="tag">IoT</span>
+                            <span class="tag">ARM</span>
+                            <span class="tag">Quantum Security</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <span>View Details <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal-up" data-color="purple">
+                    <div class="project-border"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-icon">🤝</span>
+                            <span class="project-status status-ongoing">🚧 Ongoing</span>
+                        </div>
+                        <h3 class="project-title">StudyConnector</h3>
+                        <p class="project-desc">
+                            AI-powered platform connecting students with compatible study partners 
+                            via smart matchmaking, goal-based filtering, and integrated study tools.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">AI</span>
+                            <span class="tag">Matchmaking</span>
+                            <span class="tag">EdTech</span>
+                            <span class="tag">Platform</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <span>View Details <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal-up" data-color="gold">
+                    <div class="project-border"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-icon">🗺️</span>
+                            <span class="project-status status-active">🟢 Active — Mar 2026</span>
+                        </div>
+                        <h3 class="project-title">RouteMe</h3>
+                        <p class="project-desc">
+                            Community-driven app for discovering and sharing personalized 
+                            travel routes through collaborative recommendations.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Community</span>
+                            <span class="tag">Travel Tech</span>
+                            <span class="tag">Discovery</span>
+                            <span class="tag">Maps</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <span>View Details <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <section id="achievements" class="section achievements">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="section-number">04.</span> Achievements
+            </h2>
+            <div class="achievements-wall">
+                <div class="achievement-card reveal-up" data-rank="winner">
+                    <div class="achievement-glow"></div>
+                    <span class="achievement-emoji">🥇</span>
+                    <h4 class="achievement-name">RoboHackers V3.0</h4>
+                    <span class="achievement-year">2025</span>
+                    <span class="achievement-rank">Winner</span>
+                </div>
+                <div class="achievement-card reveal-up" data-rank="winner">
+                    <div class="achievement-glow"></div>
+                    <span class="achievement-emoji">🥇</span>
+                    <h4 class="achievement-name">Genovate 2025 by IEEE</h4>
+                    <span class="achievement-year">2025</span>
+                    <span class="achievement-rank">1st Position</span>
+                </div>
+                <div class="achievement-card reveal-up" data-rank="winner">
+                    <div class="achievement-glow"></div>
+                    <span class="achievement-emoji">🥇</span>
+                    <h4 class="achievement-name">CreaXion Project</h4>
+                    <span class="achievement-year">2025</span>
+                    <span class="achievement-rank">Winner</span>
+                </div>
+                <div class="achievement-card reveal-up" data-rank="winner">
+                    <div class="achievement-glow"></div>
+                    <span class="achievement-emoji">🥇</span>
+                    <h4 class="achievement-name">IntelliVerse</h4>
+                    <span class="achievement-year">2025</span>
+                    <span class="achievement-rank">Winner</span>
+                </div>
+                <div class="achievement-card reveal-up" data-rank="winner">
+                    <div class="achievement-glow"></div>
+                    <span class="achievement-emoji">🥇</span>
+                    <h4 class="achievement-name">Elemental Crisis</h4>
+                    <span class="achievement-year">2025</span>
+                    <span class="achievement-rank">1st Position</span>
+                </div>
+                <div class="achievement-card reveal-up" data-rank="special">
+                    <div class="achievement-glow"></div>
+                    <span class="achievement-emoji">⭐</span>
+                    <h4 class="achievement-name">Microsoft Student Ambassador</h4>
+                    <span class="achievement-year">2025</span>
+                    <span class="achievement-rank">Best Member</span>
+                </div>
+                <div class="achievement-card reveal-up" data-rank="finalist">
+                    <div class="achievement-glow"></div>
+                    <span class="achievement-emoji">🎖️</span>
+                    <h4 class="achievement-name">Designathon</h4>
+                    <span class="achievement-year">2025</span>
+                    <span class="achievement-rank">Finalist</span>
+                </div>
+                <div class="achievement-card reveal-up" data-rank="finalist">
+                    <div class="achievement-glow"></div>
+                    <span class="achievement-emoji">🎖️</span>
+                    <h4 class="achievement-name">ENERGIA</h4>
+                    <span class="achievement-year">2025</span>
+                    <span class="achievement-rank">Finalist</span>
+                </div>
+                <div class="achievement-card reveal-up" data-rank="finalist">
+                    <div class="achievement-glow"></div>
+                    <span class="achievement-emoji">🎖️</span>
+                    <h4 class="achievement-name">Hackoasis</h4>
+                    <span class="achievement-year">2025</span>
+                    <span class="achievement-rank">Finalist</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section id="education" class="section education">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="section-number">05.</span> Education
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-icon">🎓</span>
+                        <h3 class="timeline-title">B.Tech CSE (IoT)</h3>
+                        <p class="timeline-institution">UEM Kolkata</p>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2024 – 2028</span>
+                            <span><i class="fas fa-star"></i> CGPA: 8.15</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-icon">📘</span>
+                        <h3 class="timeline-title">Class XII</h3>
+                        <p class="timeline-institution">Bidhannagar Govt. High School</p>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2022 – 2024</span>
+                            <span><i class="fas fa-percent"></i> 67%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-icon">📗</span>
+                        <h3 class="timeline-title">Class X</h3>
+                        <p class="timeline-institution">Annada Sundari Hindu Balika Vidyapith</p>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2021 – 2022</span>
+                            <span><i class="fas fa-percent"></i> 83.57%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CERTIFICATES ===== -->
+    <section id="certificates" class="section certificates">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="section-number">06.</span> Certifications
+            </h2>
+            <div class="certs-grid">
+                <div class="cert-card reveal-up">
+                    <div class="cert-icon"><i class="fas fa-code"></i></div>
+                    <h3 class="cert-title">Algorithmic Toolbox</h3>
+                    <p class="cert-issuer">Coursera</p>
+                </div>
+                <div class="cert-card reveal-up">
+                    <div class="cert-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3 class="cert-title">Cyber Security Fundamentals</h3>
+                    <p class="cert-issuer">Coursera</p>
+                </div>
+                <div class="cert-card reveal-up">
+                    <div class="cert-icon"><i class="fas fa-robot"></i></div>
+                    <h3 class="cert-title">AI in Industrial & Management Engineering</h3>
+                    <p class="cert-issuer">NPTEL · Score: 61%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="contact-wrapper reveal-up">
+                <h2 class="contact-heading">Let's Build Something Extraordinary 🚀</h2>
+                <p class="contact-subtext">Got an idea, a collaboration, or just want to say hi? I'd love to hear from you.</p>
+                <div class="contact-buttons">
+                    <a href="mailto:daliyapaul05@gmail.com" class="contact-btn">
+                        <i class="fas fa-envelope"></i>
+                        <span>daliyapaul05@gmail.com</span>
+                    </a>
+                    <a href="https://linkedin.com/in/daliya-paul-4b80393a9" target="_blank" rel="noopener" class="contact-btn">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="tel:+919748753104" class="contact-btn">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 97487 53104</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>Designed & Built by <span class="gradient-text">Daliya Paul</span> · 2026</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
